@@ -1,0 +1,20 @@
+.container{
+    align-content: normal;
+    display: block;
+    nav-down: inherit;
+}
+
+.separator-line {
+    border: 0;
+    height: 1px;
+    background: #ddd; /* Light gray color */
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+
+.actions-cell { display: flex; gap: 5px; }
+        
+        .btn-add { background-color: #28a745; margin-bottom: 15px; display: inline-block; text-decoration: none; padding: 10px 15px; color: white; border-radius: 4px; font-weight: bold;}
+        .btn-edit { background-color: #ffc107; color: black; text-decoration: none; padding: 6px 12px; border-radius: 4px; font-size: 14px;}
+        .btn-delete { background-color: #dc3545; color: white; border: none; padding: 6px 12px; border-radius: 4px; cursor: pointer; font-size: 14px;}
+   
